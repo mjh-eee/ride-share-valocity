@@ -1,0 +1,6 @@
+{
+  "name": "Velocity Ride-Share",
+  "description": "A luxury, premium ride-sharing web app with real-time driver tracking, ride booking, driver dashboard, and digital wallet.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
